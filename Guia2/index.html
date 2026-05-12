@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Importancia del Reciclaje</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Styles.css">
+  <style>
+    .contenido {
+      display: none; /* Oculto por defecto */
+      padding: 20px;
+      text-align: center;
+    }
+    .contenido img {
+      max-width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      margin-top: 15px;
+    }
+    .activo {
+      display: block; /* Sección activa visible */
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Importancia del Reciclaje</h1>
+    <p>Cuidemos nuestro planeta con pequeñas acciones</p>
+  </header>
+
+  <nav>
+    <a href="#" onclick="mostrar('que-es')">¿Qué es?</a>
+    <a href="#" onclick="mostrar('beneficios')">Beneficios</a>
+    <a href="#" onclick="mostrar('galeria')">Galería</a>
+    <a href="#" onclick="mostrar('contacto')">Contacto</a>
+  </nav>
+
+  <!-- Secciones dinámicas -->
+  <main>
+    <section id="que-es" class="contenido activo">
+      <h2>¿Qué es el reciclaje?</h2>
+      <p>El reciclaje es el proceso de transformar materiales usados en nuevos productos, reduciendo el consumo de recursos naturales y la contaminación.</p>
+      <img src=https://tse1.mm.bing.net/th/id/OIP.QssAukj5X50ZycYTYhbFywHaHa?rs=1&pid=ImgDetMain&o=7&rm=3 alt="Símbolo de reciclaje">
+    </section>
+
+    <section id="beneficios" class="contenido">
+      <h2>Beneficios del reciclaje</h2>
+      <ul>
+        <li>Reduce la contaminación ambiental</li>
+        <li>Disminuye el uso de recursos naturales</li>
+        <li>Genera empleo y economía circular</li>
+      </ul>
+      <img src="https://masmejores.com/wp-content/uploads/reciclaje-en-accion-1024x576.jpg" alt="Beneficios del reciclaje">
+    </section>
+
+    <section id="galeria" class="contenido">
+      <h2>Galería de reciclaje</h2>
+      <div class="galeria">
+        <div class="tarjeta">♻️ Plástico</div>
+        <div class="tarjeta">📄 Papel</div>
+        <div class="tarjeta">🪙 Metal</div>
+        <div class="tarjeta">🍃 Orgánico</div>
+      </div>
+      <img src="https://tse3.mm.bing.net/th/id/OIP.ExClMipYTKm7lE_8dQ_dGwHaF1?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Contenedores de reciclaje">
+    </section>
+
+    <section id="contacto" class="contenido">
+      <h2>Contacto</h2>
+      <p>Si deseas más información, escríbenos a: <strong>info@concienciaverde.com</strong></p>
+      <p>Teléfono: +503 2222-3333</p>
+      <img src="https://tse2.mm.bing.net/th/id/OIP._jlfXIK1aJ-xP5u2gR1PUAHaLH?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Icono de contacto">
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Conciencia Verde - Todos los derechos reservados</p>
+  </footer>
+
+  <script>
+    function mostrar(id) {
+      // Ocultar todas las secciones
+      document.querySelectorAll('.contenido').forEach(sec => sec.classList.remove('activo'));
+      // Mostrar la sección seleccionada
+      document.getElementById(id).classList.add('activo');
+    }
+  </script>
+</body>
+</html>

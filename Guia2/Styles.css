@@ -1,0 +1,86 @@
+/* Fuente y estilos generales */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f9f4;
+  color: #333;
+}
+
+/* Header */
+header {
+  background-color: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+/* Menú de navegación con Flexbox */
+nav {
+  display: flex;
+  justify-content: center;
+  background-color: #388e3c;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 15px 20px;
+  transition: background-color 0.3s;
+}
+nav a:hover {
+  background-color: #1b5e20;
+  border-radius: 5px;
+}
+
+/* Secciones principales */
+main {
+  padding: 20px;
+}
+
+section {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+/* Galería con Flexbox */
+.galeria {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+.tarjeta {
+  background-color: #e8f5e9;
+  padding: 15px;
+  border: 2px solid #81c784;
+  border-radius: 10px;
+  width: 150px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+.tarjeta:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+footer {
+  background-color: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+/* Animación suave para las secciones activas */
+.contenido {
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+.contenido.activo {
+  opacity: 1;
+}
